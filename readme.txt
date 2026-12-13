@@ -1,0 +1,1 @@
+VISORA V9. Brand Identity Packages tab and package section redesigned. Other website content and assets retained. Upload the contents of this folder to the existing HTTPS host. See IMAGE_SOURCES.txt for existing image information. Confirm commercial rights before public deployment. Add to Home Screen via Chrome or Safari. Preview HTML is self-contained for viewing only.
